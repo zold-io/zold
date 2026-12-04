@@ -73,7 +73,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.8)
+    crass (1.0.9)
     csv (3.3.7)
     cucumber (12.0.1)
       base64 (~> 0.2)
@@ -358,7 +358,7 @@ GEM
     usagewatch_ext (0.2.1)
       usagewatch (~> 0.0.6)
     useragent (0.16.11)
-    webmock (4.1.0)
+    webmock (4.2.0)
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
