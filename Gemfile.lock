@@ -369,7 +369,7 @@ GEM
       nokogiri (~> 1.8)
       rainbow (~> 3.0)
       slop (~> 4.4)
-    yard (0.9.46)
+    yard (0.9.47)
     zache (0.15.2)
     zeitwerk (2.8.3)
     zold-score (0.6.0)
