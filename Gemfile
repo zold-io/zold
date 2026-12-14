@@ -6,6 +6,7 @@
 source 'https://rubygems.org'
 gemspec
 
+gem 'benchmark', '~>0.5', require: false
 gem 'csv', '~>3.3', require: false
 gem 'cucumber', '~>12.0', require: false
 gem 'guard', '~>2.19', require: false

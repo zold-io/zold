@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: Copyright (c) 2018-2026 Zerocracy
 # SPDX-License-Identifier: MIT
 
-FROM ruby:4.0
+FROM ruby:4.0.10
 
 LABEL "repository"="https://github.com/zold-io/zold"
 LABEL "maintainer"="Yegor Bugayenko"
