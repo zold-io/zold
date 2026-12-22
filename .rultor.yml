@@ -3,7 +3,7 @@
 ---
 # yamllint disable rule:line-length
 docker:
-  image: yegor256/python
+  image: yegor256/ruby:0.0.1
 architect:
   - yegor256
 assets:
