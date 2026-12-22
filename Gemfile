@@ -6,6 +6,7 @@
 source 'https://rubygems.org'
 gemspec
 
+gem 'benchmark', '~>0.5', require: false
 gem 'csv', '~>3.3', require: false
 gem 'cucumber', '~>12.0', require: false
 gem 'guard', '~>2.19', require: false
@@ -25,6 +26,6 @@ gem 'rubocop-rake', '>0', require: false
 gem 'rubocop-rspec', '~>3.0', require: false
 gem 'simplecov', '~>1.0', require: false
 gem 'simplecov-cobertura', '~>4.0', require: false
-gem 'webmock', '~>5.0', require: false
+gem 'webmock', '~>6.0', require: false
 gem 'xcop', '>=0.6', require: false
 gem 'yard', '~>0.9', require: false
