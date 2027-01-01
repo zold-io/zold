@@ -198,7 +198,7 @@ GEM
       shellany (~> 0.0)
     openssl (3.3.3)
     ostruct (0.6.3)
-    parallel (2.3.1)
+    parallel (2.4.0)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -206,8 +206,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.3.0-arm64-darwin)
-    prism (2.3.0-x86_64-linux-gnu)
+    prism (2.3.0)
     pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -309,7 +308,7 @@ GEM
     rubocop-rake (0.7.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
