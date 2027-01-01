@@ -199,7 +199,7 @@ GEM
       shellany (~> 0.0)
     openssl (3.3.3)
     ostruct (0.6.3)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -259,7 +259,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.14.0)
+    regexp_parser (2.14.2)
     reline (0.7.0)
       io-console (~> 0.5)
     rexml (3.5.0)
@@ -299,7 +299,7 @@ GEM
     rubocop-elegant (0.8.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.75)
-    rubocop-minitest (0.42.0)
+    rubocop-minitest (0.42.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.38.0, < 2.0)
