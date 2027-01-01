@@ -117,8 +117,7 @@ GEM
       ffi (>= 1.15.0)
       logger
     eventmachine (1.2.7)
-    ffi (1.17.4-arm64-darwin)
-    ffi (1.17.4-x86_64-linux-gnu)
+    ffi (1.17.4)
     formatador (1.2.3)
       reline
     futex (0.8.6)
@@ -329,7 +328,7 @@ GEM
       rack-session (>= 2.0.0, < 3)
       tilt (~> 2.0)
     slop (4.10.1)
-    sys-proctable (1.4.0)
+    sys-proctable (1.4.1)
       ffi (~> 1.1)
     sys-uname (1.5.1)
       ffi (~> 1.1)
